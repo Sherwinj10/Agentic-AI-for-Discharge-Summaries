@@ -1,6 +1,6 @@
-# Unriddle: Agentic AI for Discharge Summaries 🩺
+# Agentic AI for Discharge Summaries 🩺
 
-This agesnt is an autonomous **ReAct (Reasoning + Acting) Agent** powered by Google Gemini 2.5 Flash that analyzes, verifies, and summarizes medical discharge PDFs. It automatically extracts critical patient data (demographics, vitals, labs, and medications), runs rigorous automated safety checks, and generates a clean, physician-ready summary.
+This agent is an autonomous **ReAct (Reasoning + Acting) Agent** powered by Google Gemini 2.5 Flash that analyzes, verifies, and summarizes medical discharge PDFs. It automatically extracts critical patient data (demographics, vitals, labs, and medications), runs rigorous automated safety checks, and generates a clean, physician-ready summary.
 
 A dedicated **Safety Auditor** continuously observes the agent's output, flagging potentially hallucinated clinical inferences, dangerous drug interactions, and discrepancies in medication reconciliation.
 
