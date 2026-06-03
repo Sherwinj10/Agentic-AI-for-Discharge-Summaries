@@ -45,6 +45,8 @@ pnpm-debug.log*
 backend/.ocr_cache/
 backend/output/
 backend/uploads/
+DScribe_Architecture_Overview.md
+REFERENCE_GUIDE.md
 
 # OS / Editor
 .DS_Store
