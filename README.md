@@ -176,7 +176,7 @@ graph TD
 
 ### 1. Agent's Loop Design (ReAct)
 
-The core intelligence is driven by a custom **ReAct (Reasoning + Acting)** loop, capped at 25 iterations for safety.
+The core intelligence is driven by a custom **ReAct (Reasoning + Acting)** loop, capped at 15 iterations for safety.
 
 - **Observation:** At every step, the agent reads the full current state (e.g., `Demographics: ✅ | Meds Reconciled: ❌`).
 - **Reasoning:** The agent evaluates a strict priority-ordered set of clinical rules to determine the *only* logical next action.
